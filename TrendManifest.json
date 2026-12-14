@@ -1,0 +1,217 @@
+{
+  "generatedAt" : "2026-12-14T03:52:12Z",
+  "templates" : [
+    {
+      "addedAt" : "2026-12-14T03:43:50Z",
+      "id" : "neon-night-walk",
+      "look" : {
+        "contrast" : -0.174,
+        "exposure" : -0.342,
+        "fade" : 0.35,
+        "grain" : 0.15,
+        "highlights" : 0.133,
+        "saturation" : 0.6,
+        "skin_smoothing" : 0.45,
+        "tint" : 0.351,
+        "vignette" : 0.35,
+        "warmth" : -0.6
+      },
+      "name" : {
+        "en" : "Neon Night",
+        "zh-Hans" : "霓虹夜街"
+      },
+      "note" : {
+        "en" : "Blended from 2 trending shots: moody, cool, vivid.",
+        "zh-Hans" : "融合 2 张热门照片的风格：暗调、冷调、浓郁。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.577,
+            0.91
+          ],
+          "leftElbow" : [
+            0.675,
+            0.445
+          ],
+          "leftHip" : [
+            0.542,
+            0.6
+          ],
+          "leftKnee" : [
+            0.577,
+            0.747
+          ],
+          "leftShoulder" : [
+            0.577,
+            0.357
+          ],
+          "leftWrist" : [
+            0.592,
+            0.534
+          ],
+          "neck" : [
+            0.498,
+            0.342
+          ],
+          "nose" : [
+            0.498,
+            0.282
+          ],
+          "rightAnkle" : [
+            0.436,
+            0.908
+          ],
+          "rightElbow" : [
+            0.331,
+            0.441
+          ],
+          "rightHip" : [
+            0.454,
+            0.6
+          ],
+          "rightKnee" : [
+            0.436,
+            0.746
+          ],
+          "rightShoulder" : [
+            0.419,
+            0.347
+          ],
+          "rightWrist" : [
+            0.414,
+            0.53
+          ],
+          "root" : [
+            0.498,
+            0.6
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Hands on Hips",
+        "zh-Hans" : "双手叉腰"
+      },
+      "scene" : {
+        "backdrop" : "city",
+        "bottom" : "#DFCFC7",
+        "ground" : "#404850",
+        "horizon" : 0.6,
+        "skyBottom" : "#686880",
+        "skyTop" : "#303848",
+        "top" : "#FFFFE7"
+      },
+      "sources" : 2,
+      "subtitle" : {
+        "en" : "Neon · teal & pink",
+        "zh-Hans" : "霓虹 · 青粉撞色"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T03:43:44Z",
+      "id" : "seaside-breeze",
+      "look" : {
+        "contrast" : -0.6,
+        "exposure" : 0.5,
+        "fade" : 0.35,
+        "highlights" : 0.25,
+        "saturation" : -0.33,
+        "skin_brightening" : 0.2,
+        "skin_smoothing" : 0.5,
+        "tint" : -0.6,
+        "warmth" : -0.6
+      },
+      "name" : {
+        "en" : "Seaside Breeze",
+        "zh-Hans" : "海边微风"
+      },
+      "note" : {
+        "en" : "Blended from 3 trending shots: bright, cool, muted.",
+        "zh-Hans" : "融合 3 张热门照片的风格：明亮、冷调、低饱和。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.548,
+            0.85
+          ],
+          "leftElbow" : [
+            0.591,
+            0.463
+          ],
+          "leftHip" : [
+            0.532,
+            0.579
+          ],
+          "leftKnee" : [
+            0.548,
+            0.717
+          ],
+          "leftShoulder" : [
+            0.548,
+            0.375
+          ],
+          "leftWrist" : [
+            0.601,
+            0.552
+          ],
+          "neck" : [
+            0.485,
+            0.37
+          ],
+          "nose" : [
+            0.485,
+            0.322
+          ],
+          "rightAnkle" : [
+            0.422,
+            0.856
+          ],
+          "rightElbow" : [
+            0.336,
+            0.406
+          ],
+          "rightHip" : [
+            0.438,
+            0.585
+          ],
+          "rightKnee" : [
+            0.422,
+            0.723
+          ],
+          "rightShoulder" : [
+            0.421,
+            0.383
+          ],
+          "rightWrist" : [
+            0.386,
+            0.326
+          ],
+          "root" : [
+            0.485,
+            0.582
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "One Hand Raised",
+        "zh-Hans" : "单手举起"
+      },
+      "scene" : {
+        "backdrop" : "sea",
+        "bottom" : "#504858",
+        "ground" : "#7097AF",
+        "horizon" : 0.6,
+        "skyBottom" : "#CFBFB7",
+        "skyTop" : "#A7BFB7",
+        "top" : "#C7B7A7"
+      },
+      "sources" : 3,
+      "subtitle" : {
+        "en" : "Bright · Cool · Muted",
+        "zh-Hans" : "明亮 · 冷调 · 低饱和"
+      }
+    }
+  ],
+  "version" : 1
+}
