@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-14T03:52:12Z",
+  "generatedAt" : "2026-12-14T04:01:37Z",
   "templates" : [
     {
       "addedAt" : "2026-12-14T03:43:50Z",
@@ -210,6 +210,326 @@
       "subtitle" : {
         "en" : "Bright · Cool · Muted",
         "zh-Hans" : "明亮 · 冷调 · 低饱和"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T04:00:50Z",
+      "id" : "park-casual-sit",
+      "look" : {
+        "contrast" : -0.036,
+        "exposure" : -0.265,
+        "fade" : 0.35,
+        "highlight_hue" : 197.307,
+        "highlight_tone" : 0.5,
+        "highlights" : -0.459,
+        "saturation" : 0.481,
+        "skin_brightening" : 0.2,
+        "skin_smoothing" : 0.5,
+        "tint" : 0.096,
+        "warmth" : 0.6
+      },
+      "name" : {
+        "en" : "Park Casual Sit",
+        "zh-Hans" : "公园随性坐"
+      },
+      "note" : {
+        "en" : "Blended from 2 trending shots: moody, warm, vivid.",
+        "zh-Hans" : "融合 2 张热门照片的风格：暗调、暖调、浓郁。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.55,
+            0.985
+          ],
+          "leftElbow" : [
+            0.572,
+            0.675
+          ],
+          "leftHip" : [
+            0.483,
+            0.765
+          ],
+          "leftKnee" : [
+            0.563,
+            0.869
+          ],
+          "leftShoulder" : [
+            0.563,
+            0.593
+          ],
+          "leftWrist" : [
+            0.581,
+            0.753
+          ],
+          "neck" : [
+            0.515,
+            0.586
+          ],
+          "nose" : [
+            0.535,
+            0.546
+          ],
+          "rightAnkle" : [
+            0.612,
+            0.935
+          ],
+          "rightElbow" : [
+            0.501,
+            0.671
+          ],
+          "rightHip" : [
+            0.42,
+            0.765
+          ],
+          "rightKnee" : [
+            0.559,
+            0.825
+          ],
+          "rightShoulder" : [
+            0.463,
+            0.593
+          ],
+          "rightWrist" : [
+            0.496,
+            0.748
+          ],
+          "root" : [
+            0.452,
+            0.765
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Casual Sit",
+        "zh-Hans" : "随性坐姿"
+      },
+      "scene" : {
+        "backdrop" : "trees",
+        "bottom" : "#C7BF9F",
+        "ground" : "#584838",
+        "horizon" : 0.71,
+        "skyBottom" : "#484038",
+        "skyTop" : "#97A7A7",
+        "top" : "#A78778"
+      },
+      "sources" : 2,
+      "subtitle" : {
+        "en" : "Seated · relaxed · warm film tone",
+        "zh-Hans" : "坐姿 · 放松 · 暖调胶片感"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T04:01:32Z",
+      "id" : "hands-in-pockets",
+      "look" : {
+        "contrast" : -0.023,
+        "exposure" : 0.273,
+        "fade" : 0.35,
+        "highlight_hue" : 50.37,
+        "highlight_tone" : 0.466,
+        "highlights" : -0.426,
+        "saturation" : 0.151,
+        "skin_brightening" : 0.2,
+        "skin_smoothing" : 0.5,
+        "tint" : -0.6,
+        "warmth" : 0.6
+      },
+      "name" : {
+        "en" : "Hands in Pockets",
+        "zh-Hans" : "插兜随性站"
+      },
+      "note" : {
+        "en" : "Blended from 2 trending shots: bright, warm, vivid.",
+        "zh-Hans" : "融合 2 张热门照片的风格：明亮、暖调、浓郁。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.548,
+            0.881
+          ],
+          "leftElbow" : [
+            0.579,
+            0.392
+          ],
+          "leftHip" : [
+            0.507,
+            0.539
+          ],
+          "leftKnee" : [
+            0.548,
+            0.711
+          ],
+          "leftShoulder" : [
+            0.551,
+            0.274
+          ],
+          "leftWrist" : [
+            0.52,
+            0.486
+          ],
+          "neck" : [
+            0.444,
+            0.27
+          ],
+          "nose" : [
+            0.437,
+            0.208
+          ],
+          "rightAnkle" : [
+            0.401,
+            0.881
+          ],
+          "rightElbow" : [
+            0.296,
+            0.403
+          ],
+          "rightHip" : [
+            0.381,
+            0.539
+          ],
+          "rightKnee" : [
+            0.381,
+            0.712
+          ],
+          "rightShoulder" : [
+            0.337,
+            0.288
+          ],
+          "rightWrist" : [
+            0.332,
+            0.478
+          ],
+          "root" : [
+            0.444,
+            0.539
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Hands in Pockets",
+        "zh-Hans" : "双手插兜"
+      },
+      "scene" : {
+        "backdrop" : "street",
+        "bottom" : "#182038",
+        "ground" : "#70808F",
+        "horizon" : 0.91,
+        "skyBottom" : "#807060",
+        "skyTop" : "#8F8058",
+        "top" : "#486080"
+      },
+      "sources" : 2,
+      "subtitle" : {
+        "en" : "Full body · relaxed lean · clean wall",
+        "zh-Hans" : "全身 · 放松站姿 · 干净背景墙"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T04:01:32Z",
+      "id" : "city-walk-away",
+      "look" : {
+        "contrast" : 0.368,
+        "exposure" : 0.209,
+        "fade" : 0.239,
+        "highlights" : -0.219,
+        "saturation" : -0.435,
+        "skin_brightening" : 0.2,
+        "skin_smoothing" : 0.5,
+        "tint" : -0.028,
+        "vignette" : 0.078,
+        "warmth" : 0.408
+      },
+      "name" : {
+        "en" : "City Walk-Away",
+        "zh-Hans" : "街头背影漫步"
+      },
+      "note" : {
+        "en" : "Blended from 4 trending shots: bright, warm, muted.",
+        "zh-Hans" : "融合 4 张热门照片的风格：明亮、暖调、低饱和。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.427,
+            0.884
+          ],
+          "leftElbow" : [
+            0.357,
+            0.474
+          ],
+          "leftHip" : [
+            0.427,
+            0.591
+          ],
+          "leftKnee" : [
+            0.427,
+            0.74
+          ],
+          "leftShoulder" : [
+            0.368,
+            0.373
+          ],
+          "leftWrist" : [
+            0.345,
+            0.57
+          ],
+          "neck" : [
+            0.454,
+            0.364
+          ],
+          "nose" : [
+            0.49,
+            0.318
+          ],
+          "rightAnkle" : [
+            0.501,
+            0.883
+          ],
+          "rightElbow" : [
+            0.589,
+            0.469
+          ],
+          "rightHip" : [
+            0.535,
+            0.591
+          ],
+          "rightKnee" : [
+            0.518,
+            0.739
+          ],
+          "rightShoulder" : [
+            0.543,
+            0.373
+          ],
+          "rightWrist" : [
+            0.546,
+            0.538
+          ],
+          "root" : [
+            0.481,
+            0.591
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Walking Away",
+        "zh-Hans" : "走远的背影"
+      },
+      "scene" : {
+        "backdrop" : "street",
+        "bottom" : "#484850",
+        "ground" : "#686860",
+        "horizon" : 0.83,
+        "skyBottom" : "#97978F",
+        "skyTop" : "#878F8F",
+        "top" : "#786860"
+      },
+      "sources" : 4,
+      "subtitle" : {
+        "en" : "Back view · mid-stride · street depth",
+        "zh-Hans" : "背影 · 迈步中 · 街道纵深"
       }
     }
   ],
