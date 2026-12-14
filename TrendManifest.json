@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-14T04:01:37Z",
+  "generatedAt" : "2026-12-14T13:35:47Z",
   "templates" : [
     {
       "addedAt" : "2026-12-14T03:43:50Z",
@@ -530,6 +530,218 @@
       "subtitle" : {
         "en" : "Back view · mid-stride · street depth",
         "zh-Hans" : "背影 · 迈步中 · 街道纵深"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T13:35:47Z",
+      "id" : "seaside-gaze",
+      "look" : {
+        "contrast" : -0.087,
+        "exposure" : 0.2,
+        "fade" : 0.35,
+        "highlight_hue" : 181.239,
+        "highlight_tone" : 0.148,
+        "highlights" : -0.5,
+        "saturation" : -0.046,
+        "skin_smoothing" : 0.45,
+        "tint" : -0.6,
+        "warmth" : -0.47
+      },
+      "name" : {
+        "en" : "Seaside Gaze",
+        "zh-Hans" : "海边眺望"
+      },
+      "note" : {
+        "en" : "Blended from 3 trending shots: bright, cool, matte.",
+        "zh-Hans" : "融合 3 张热门照片的风格：明亮、冷调、哑光。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.467,
+            0.992
+          ],
+          "leftElbow" : [
+            0.452,
+            0.604
+          ],
+          "leftHip" : [
+            0.495,
+            0.735
+          ],
+          "leftKnee" : [
+            0.464,
+            0.868
+          ],
+          "leftShoulder" : [
+            0.491,
+            0.523
+          ],
+          "leftWrist" : [
+            0.457,
+            0.68
+          ],
+          "neck" : [
+            0.511,
+            0.532
+          ],
+          "nose" : [
+            0.516,
+            0.485
+          ],
+          "rightAnkle" : [
+            0.507,
+            1.004
+          ],
+          "rightElbow" : [
+            0.519,
+            0.65
+          ],
+          "rightHip" : [
+            0.526,
+            0.745
+          ],
+          "rightKnee" : [
+            0.51,
+            0.88
+          ],
+          "rightShoulder" : [
+            0.53,
+            0.558
+          ],
+          "rightWrist" : [
+            0.519,
+            0.716
+          ],
+          "root" : [
+            0.511,
+            0.74
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Looking Out",
+        "zh-Hans" : "眺望远方"
+      },
+      "scene" : {
+        "backdrop" : "sea",
+        "bottom" : "#403030",
+        "ground" : "#484848",
+        "horizon" : 0.86,
+        "skyBottom" : "#585850",
+        "skyTop" : "#879F9F",
+        "top" : "#584040"
+      },
+      "sources" : 3,
+      "subtitle" : {
+        "en" : "Side or back view · looking out to sea · full body",
+        "zh-Hans" : "侧身或背身 · 望向海面 · 全身"
+      }
+    },
+    {
+      "addedAt" : "2026-12-14T13:35:47Z",
+      "id" : "winter-collar",
+      "look" : {
+        "contrast" : -0.153,
+        "exposure" : 0.001,
+        "fade" : 0.35,
+        "highlights" : -0.5,
+        "saturation" : -0.6,
+        "skin_brightening" : 0.2,
+        "skin_smoothing" : 0.5,
+        "tint" : 0.361,
+        "vignette" : 0.175,
+        "warmth" : -0.406
+      },
+      "name" : {
+        "en" : "Cozy Winter Collar",
+        "zh-Hans" : "冬日拢领"
+      },
+      "note" : {
+        "en" : "Blended from 2 trending shots: cool, muted, matte.",
+        "zh-Hans" : "融合 2 张热门照片的风格：冷调、低饱和、哑光。"
+      },
+      "pose" : {
+        "joints" : {
+          "leftAnkle" : [
+            0.524,
+            0.989
+          ],
+          "leftElbow" : [
+            0.659,
+            0.544
+          ],
+          "leftHip" : [
+            0.595,
+            0.682
+          ],
+          "leftKnee" : [
+            0.577,
+            0.84
+          ],
+          "leftShoulder" : [
+            0.634,
+            0.437
+          ],
+          "leftWrist" : [
+            0.592,
+            0.473
+          ],
+          "neck" : [
+            0.537,
+            0.434
+          ],
+          "nose" : [
+            0.499,
+            0.385
+          ],
+          "rightAnkle" : [
+            0.532,
+            0.984
+          ],
+          "rightElbow" : [
+            0.39,
+            0.552
+          ],
+          "rightHip" : [
+            0.478,
+            0.674
+          ],
+          "rightKnee" : [
+            0.497,
+            0.833
+          ],
+          "rightShoulder" : [
+            0.44,
+            0.45
+          ],
+          "rightWrist" : [
+            0.424,
+            0.456
+          ],
+          "root" : [
+            0.537,
+            0.678
+          ]
+        }
+      },
+      "poseName" : {
+        "en" : "Hands at Collar",
+        "zh-Hans" : "手拢衣领"
+      },
+      "scene" : {
+        "backdrop" : "street",
+        "bottom" : "#504040",
+        "ground" : "#787880",
+        "horizon" : 0.56,
+        "skyBottom" : "#787880",
+        "skyTop" : "#787878",
+        "top" : "#483838"
+      },
+      "sources" : 2,
+      "subtitle" : {
+        "en" : "Hands at collar · winter coat · soft mood",
+        "zh-Hans" : "双手拢衣领 · 冬季外套 · 温柔氛围"
       }
     }
   ],
